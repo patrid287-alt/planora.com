@@ -4,7 +4,7 @@ Planora is a web-based **Study Planner and Academic Resource Management System**
 
 The project provides a simple platform where users can create and manage study tasks, track completed work, maintain personal tasks, and access uploaded notes and Previous Year Questions (PYQs).
 
-## 🎯 Project Objective
+##  Project Objective
 
 The main objective of Planora is to provide students with a centralized platform for:
 
@@ -15,15 +15,15 @@ The main objective of Planora is to provide students with a centralized platform
 - Maintaining a simple and easy-to-use study dashboard
 - Providing user authentication through registration and login
 
-## ✨ Features
+##  Features
 
-### 👤 User Management
+### User Management
 - User registration
 - User login and logout
 - Session-based authentication
 - User management
 
-### 📋 Task Management
+###  Task Management
 - Add new study tasks
 - View tasks
 - Edit tasks
@@ -31,13 +31,13 @@ The main objective of Planora is to provide students with a centralized platform
 - Mark tasks as completed
 - Manage academic tasks
 
-### 📝 Personal Tasks
+###  Personal Tasks
 - Add personal study tasks
 - View personal tasks
 - Edit personal tasks
 - Delete personal tasks
 
-### 📚 Study Resources
+### Study Resources
 - Upload study notes
 - View uploaded notes
 - Delete notes
@@ -46,11 +46,11 @@ The main objective of Planora is to provide students with a centralized platform
 - Delete PYQs
 - Store uploaded files in the project
 
-### 📊 Dashboard
+### Dashboard
 - Central dashboard for accessing major features
 - Task and study-resource management from one place
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 ### Frontend
 - HTML5
@@ -69,7 +69,7 @@ The main objective of Planora is to provide students with a centralized platform
 - Apache
 - MySQL
 
-## 💻 System Requirements
+##  System Requirements
 
 Before running the project, install:
 
@@ -86,7 +86,7 @@ Before running the project, install:
 4. **MySQL / MariaDB**
    - MySQL or the MariaDB version bundled with XAMPP
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Study_Planner_Project/
@@ -118,7 +118,7 @@ Study_Planner_Project/
     └── Uploaded notes, PYQs and other study resources
 ```
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### 1. Install XAMPP
 
@@ -215,7 +215,7 @@ The database is used to store application data such as:
 - Previous Year Questions
 - Task completion information
 
-## 🔐 Authentication
+##  Authentication
 
 Planora uses PHP-based authentication and sessions to manage logged-in users.
 
@@ -226,7 +226,7 @@ The main authentication pages are:
 - `logout.php` – Logout
 - `users.php` – User management
 
-## 📖 Main Modules
+##  Main Modules
 
 | Module | Purpose |
 |---|---|
@@ -238,7 +238,7 @@ The main authentication pages are:
 | PYQs | Upload and access Previous Year Questions |
 | User Management | Manage registered users |
 
-## 🔄 Basic Workflow
+##  Basic Workflow
 
 ```text
 User
@@ -257,7 +257,7 @@ Delete         Delete              ↓
 Complete
 ```
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 The project can be extended with:
 
@@ -276,7 +276,7 @@ The project can be extended with:
 - Cloud deployment
 - Online database hosting
 
-## 🔒 Security Improvements
+##  Security Improvements
 
 For a production version, the following should be implemented:
 
@@ -285,12 +285,12 @@ For a production version, the following should be implemented:
 - Prepared statements for database queries
 - CSRF protection
 - Server-side validation
-- File upload validation
+- file upload validation
 - File size restrictions
 - Secure session configuration
 - Access control for uploaded resources
 
-## 📌 Project Type
+##  Project Type
 
 **Academic Mini Project**
 
@@ -302,7 +302,7 @@ For a production version, the following should be implemented:
 
 **Database:** MySQL / MariaDB
 
-## 👩‍💻 Development
+##  Development
 
 This project is developed as an academic web development project to demonstrate:
 
@@ -314,6 +314,6 @@ This project is developed as an academic web development project to demonstrate:
 - Database-driven web applications
 - Frontend and backend integration
 
-## 📄 License
+##  License
 
 This project is intended primarily for academic and educational purposes.
